@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Al Farooq Optics",
+    "slug": "alfarooq-optics",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#11151A"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#11151A"
+      },
+      "package": "com.alfarooqoptics.pos",
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_WIFI_STATE"]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alfarooqoptics.pos"
+    },
+    "plugins": ["expo-router", "expo-sqlite"]
+  }
+}
